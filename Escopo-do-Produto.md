@@ -1,0 +1,1 @@
+O propósito do sistema é auxiliar o gerenciamento reservas, controle de frota/veículos, assim como tornar o processo de reserva de veículos mais simples e rápido, podendo o usuário, por exemplo: reservar, editar e cancelar.   
