@@ -1,5 +1,6 @@
 # Sistema de Locação de Veículos 
-
+## ESCOPO DO PRODUTO
+O propósito do sistema é auxiliar o gerenciamento reservas, controle de frota/veículos, assim como tornar o processo de reserva de veículos mais simples e rápido, podendo o usuário, por exemplo: reservar, editar e cancelar.   
 ## Descrição do Produto
 O SLV é um projeto com voltado para área de locação de veículos (aluguel, entrega e devolução). A parte de cadastro de veículo permitirá um melhor e mais fácil controle em da frota de veículos da locadora. Logo, o sistema permitirá o controle dos clientes que pretende alugar ou que alugaram os veículos. Além disso, a aplicação permitirá controle de reservas de veículos. 
 Em relação ao cadastro de veículos vai permitir com que os funcionários informem ao sistema informações do veículo e de seu proprietário, pode-se citar como exemplo modelo, placa, renavan e nome do proprietário. 
