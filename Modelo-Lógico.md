@@ -1,0 +1,1 @@
+![](https://github.com/leocassiosilva/documentacao/blob/master/Modelagem_bd/Modelo_logico_segunda_versao/Modelo_logico.jpg)
