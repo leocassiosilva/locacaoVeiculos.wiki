@@ -1,0 +1,1 @@
+Para você conseguir usar nosso sistema deve seguir as instruções e uso de ferramentas para que funcione normalmente. 
