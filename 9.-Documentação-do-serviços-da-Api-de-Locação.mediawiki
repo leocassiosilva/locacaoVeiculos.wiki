@@ -4,7 +4,6 @@
 [Documentação da Api](https://apirest-locacoes.herokuapp.com/swagger-ui.html) 
 
 ## Tutorial de como visualizar os serviços no **Swagger**
+**URL YouTube:**  https://youtu.be/SKw3cIWiPJU. 
 
-URL YouTube https://youtu.be/SKw3cIWiPJU. 
-URL git : https://github.com/leocassiosilva/documentacao/blob/master/swagger/swagger.mp4
 
